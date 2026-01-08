@@ -1,0 +1,108 @@
+{
+  "mag": "Spiderman",
+  "intro": "Héros, arcs et univers",
+  "logo": "assets/images/spider.avif",
+
+  "cta": {
+    "text": "Plonger dans les comics",
+    "label": "Découvrir"
+  },
+
+  "feature": {
+    "title": "Saga 2025 : multivers et héritage",
+    "description": "Entre cinéma et BD.",
+    "content": "Analyse des arcs narratifs et de leur évolution.",
+    "date": "1er Décembre 2025",
+    "theme": "Univers",
+    "author": "Clairephane",
+    "imageHero": "assets/texture/spider.avif"
+  },
+ "articles": [
+  {
+    "title": "Villains iconiques",
+    "description": "Galerie d'antagonistes.",
+    "content": "Motivations et enjeux.",
+    "date": "28 Novembre 2025",
+    "theme": "Antagonistes",
+    "author": "Rédaction",
+    "image": "assets/texture/sp.webp",
+    "rating": 4.6,
+    "views": 8700
+  },
+  {
+    "title": "Costumes et DA",
+    "description": "Symboles et textures.",
+    "content": "Rouge/bleu, noir/blanc.",
+    "date": "24 Novembre 2025",
+    "theme": "Design",
+    "author": "Clairephane",
+    "image": "assets/texture/peter.webp",
+    "rating": 4.5,
+    "views": 8200
+  },
+  {
+    "title": "Miles & Gwen",
+    "description": "Dynamique et style.",
+    "content": "Évolution et liens.",
+    "date": "20 Novembre 2025",
+    "theme": "Héros",
+    "author": "Rédaction",
+    "image": "assets/texture/der.avif",
+    "rating": 4.4,
+    "views": 7600
+  },
+  {
+    "title": "Multivers : cohérence",
+    "description": "Passerelles et règles.",
+    "content": "Ancrages et variantes.",
+    "date": "16 Novembre 2025",
+    "theme": "Univers",
+    "author": "Clairephane",
+    "image": "assets/texture/wallp.jpg",
+    "rating": 4.3,
+    "views": 7100
+  },
+  {
+    "title": "BD : arcs marquants",
+    "description": "Classiques et modernes.",
+    "content": "Ultimate, 616, Spider-Gwen.",
+    "date": "12 Novembre 2025",
+    "theme": "Comics",
+    "author": "Rédaction",
+    "image": "assets/texture/images.jpg",
+    "rating": 4.2,
+    "views": 6200
+  }
+],
+
+  "themes": [
+    {
+      "nom": "Comics",
+      "description": "BD et films.",
+      "icon": "🕷️"
+    },
+    {
+      "nom": "Cinéma",
+      "description": "Films et séries.",
+      "icon": "🎬"
+    },
+    {
+      "nom": "Univers",
+      "description": "Multivers et règles.",
+      "icon": "🌌"
+    }
+  ],
+
+  "contributors": [
+    {
+      "prenom": "Clairephane",
+      "nom": "",
+      "expertise": "Fan comics",
+      "bio": "Analyse des arcs.",
+      "avatar": "assets/texture/pdp.jpg",
+      "email": "clairephane@spidey.com",
+      "articlesCount": 15,
+      "followersCount": 3400
+    }
+  ]
+}
